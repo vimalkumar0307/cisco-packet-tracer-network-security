@@ -1,0 +1,4 @@
+cisco-packet-tracer-network-security/
+ ├── network-security.pkt        ← your Packet Tracer file
+ ├── README.md                   ← your project description
+ └── images/ (optional)          ← screenshots of your network
